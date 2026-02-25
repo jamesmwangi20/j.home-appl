@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>JOY HOME APPLIANCES</title>
+  <link rel="stylesheet"href="style.css">
+</head>
+
+
+<body>
+
+<header>
+  <h1 class="header">JOY HOME APPLIANCES STORE</h1>
+</header>
+<section class="ct">
+    <a href="cart.html" class="cart-floating">
+        🛒 <span id="cart-count">0</span>
+    </a>
+<button id="theme-toggle">🌙</button>
+</section>
+
+<!--checkout button for testing-->
+<button id="checkout-btn">Checkout</button>
+
+
+<section class="hero">
+  <h2>Latest Electronics Deals</h2>
+  <p>Phones • Laptops • Accessories</p>
+    <p>Your trusted destination for quality home appliances at unbeatable prices.</p>
+</section>
+<section class="products">
+
+  <!--electric cookers-->
+  <div class="card">
+    <img src="images/49.jpeg">
+      <h3>Electric Cooker</h3>
+      <p>KES 17,000</p>
+      <button onclick="addToCart('Electric Cooker',17000,'images/49.jpeg')">
+          Add to cart
+      </button>
+  </div>
+
+    <div class="card">
+    <img src="images/52.jpeg">
+      <h3>Electric Cooker</h3>
+      <p>KES 19,000</p>
+      <button onclick="addToCart('Electric Cooker',19000,'images/52.jpeg')">
+          Add to cart
+      </button>
+  </div>
+
+    <div class="card">
+    <img src="images/53.jpeg">
+      <h3>Electric Cooker</h3>
+      <p>KES 24,000</p>
+      <button onclick="addToCart('Electric Cooker',24000,'images/53.jpeg')">
+          Add to cart
+      </button>
+  </div>
+
+  <div class="card">
+    <img src="images/54.jpeg">
+      <h3>Electric Cooker</h3>
+      <p>KES 8,000</p>
+      <button onclick="addToCart('Electric Cooker',8000,'images/54.jpeg')">
+          Add to cart
+      </button>
+  </div>
+
+  <!--television-->
+ <div class="card">
+    <img src="images/13.jpeg">
+      <h3>TCL Android 32inchTV</h3>
+      <p>32" KES 15,000</p>
+      <button onclick="addToCart('TCL Android 32 inchTV',15000,'images/13.jpeg')">
+          Add to cart
+      </button>
+  </div>
+
+  <div class="card">
+    <img src="images/13.jpeg">
+      <h3>TCL Android 43inchTV</h3>
+      <p>43" KES 27,000</p>
+      <button onclick="addToCart('TCL Android 43inchTV',27000,'images/13.jpeg')">
+          Add to cart
+      </button>
+  </div>
+
+  <div class="card">
+    <img src="images/13.jpeg">
+      <h3>TCL Android 50inchTV</h3>
+      <p>50" KES 43,000</p>
+      <button onclick="addToCart('TCL Android 50inchTV',27000,'images/13.jpeg')">
+          Add to cart
+      </button>
+  </div>
+
+   <div class="card">
+    <img src="images/13.jpeg">
+      <h3>TCL Android 55inchTV</h3>
+      <p>55" KES 43,000</p>
+      <button onclick="addToCart('TCL Android 55inchTV',27000,'images/13.jpeg')">
+          Add to cart
+      </button>
+  </div>
+
+   <div class="card">
+    <img src="images/13.jpeg">
+      <h3>TCL Android 65inchTV</h3>
+      <p>65" KES 43,000</p>
+      <button onclick="addToCart('TCL Android 65inchTV',27000,'images/13.jpeg')">
+          Add to cart
+      </button>
+  </div>
+
+   <div class="card">
+    <img src="images/13.jpeg">
+      <h3>TCL Android 75inchTV</h3>
+      <p>75" KES 43,000</p>
+      <button onclick="addToCart('TCL Android 75inchTV',27000,'images/13.jpeg')">
+          Add to cart
+      </button>
+  </div>
+  
+  <!--fridge-->
+  <div class="card">
+    <img src="images/3.jpeg">
+    <h3>Fridge</h3>
+    <p>KES 50,000</p>
+    <button onclick="addToCart('Fridge',50000,'images/3.jpeg')">
+          Add to cart
+      </button>
+  </div>
+
+  <div class="card">
+    <img src="images/4.jpeg">
+    <h3>Mini Fridge</h3>
+    <p>KES 30,000</p>
+    <button onclick="addToCart('Mini Fridge',30000,'images/4.jpeg')">
+          Add to cart
+      </button>
+  </div>
+
+   <div class="card">
+    <img src="images/4.jpeg">
+    <h3>Mini Fridge</h3>
+    <p>KES 40,000</p>
+    <button onclick="addToCart('Mini Fridge',40000,'images/4.jpeg')">
+          Add to cart
+      </button>
+  </div>
+
+  <!--fun-->
+     <div class="card">
+    <img src="images/21.jpeg">
+    <h3>Electric Fan</h3>
+    <p>KES 3,000</p>
+    <button onclick="addToCart('Electric Fan',3000,'images/21.jpeg')">
+          Add to cart
+      </button>
+  </div>
+
+       <div class="card">
+    <img src="images/22.jpeg">
+    <h3>Electric Fan</h3>
+    <p>KES 2,500</p>
+    <button onclick="addToCart('Electric Fan',2500,'images/22.jpeg')">
+          Add to cart
+      </button>
+  </div>
+
+       <div class="card">
+    <img src="images/23.jpeg">
+    <h3>Electric Heater</h3>
+    <p>KES 3,000</p>
+    <button onclick="addToCart('Electric Heater',3000,'images/23.jpeg')">
+          Add to cart
+      </button>
+  </div>
+
+    <!--SUBWOOFERS-->
+    <div class="card">
+    <img src="images/24.jpeg">
+    <h3>Deluxe Home Theater System</h3>
+    <p>KES 11,000</p>
+    <button onclick="addToCart('Deluxe Home Theater System',11000,'images/24.jpeg')">
+          Add to cart
+      </button>
+  </div>
+
+     <div class="card">
+    <img src="images/25.jpeg">
+      <h3>Soundbar Speaker System</h3>
+      <p>KES 15,000</p>
+      <button onclick="addToCart('Soundbar Speaker System',27000,'images/13.jpeg')">
+          Add to cart
+      </button>
+  </div>
+
+       <div class="card">
+    <img src="images/26.jpeg">
+      <h3>Mini Home Theater System</h3>
+      <p>KES 6,000</p>
+      <button onclick="addToCart('Mini Home Theater System',6000,'images/26.jpeg')">
+          Add to cart
+      </button>
+  </div>
+
+       <div class="card">
+    <img src="images/27.jpeg">
+      <h3>Amtec Sound System</h3>
+      <p>KES 6,000</p>
+      <button onclick="addToCart('Amtec Sound System',6000,'images/27.jpeg')">
+          Add to cart
+      </button>
+  </div>
+
+       <div class="card">
+    <img src="images/28.jpeg">
+      <h3>Amtec Sound System</h3>
+      <p>KES 8,000</p>
+      <button onclick="addToCart('Amtec Sound System',8000,'images/28.jpeg')">
+          Add to cart
+      </button>
+  </div>
+
+    <!--suitcase-->
+       <div class="card">
+    <img src="images/9.jpeg">
+      <h3>Fibre Suitcase</h3>
+      <p>KES 3,000</p>
+      <button onclick="addToCart('Fibre Suitcase',3000,'images/9.jpeg')">
+          Add to cart
+      </button>
+  </div>
+
+       <div class="card">
+    <img src="images/10.jpeg">
+      <h3>Fibre Suitcase</h3>
+      <p>KES 3,000</p>
+      <button onclick="addToCart('Fibre Suitcase',3000,'images/10.jpeg')">
+          Add to cart
+      </button>
+  </div>
+
+    <!--water dispenser-->
+        <div class="card">
+    <img src="images/29.jpeg">
+      <h3>Nunix Water Dispenser</h3>
+      <p>KES 9,500</p>
+      <button onclick="addToCart('Nunix Water Dispenser',9500,'images/29.jpeg')">
+          Add to cart
+      </button>
+  </div>
+
+        <div class="card">
+    <img src="images/30.jpeg">
+      <h3>Nunix Water Dispenser</h3>
+      <p>KES 4,500</p>
+      <button onclick="addToCart('Nunix Water Dispenser',4500,'images/30.jpeg')">
+          Add to cart
+      </button>
+  </div>
+
+    <!--Electric Blender-->
+           <div class="card">
+    <img src="images/31.jpeg">
+      <h3>Blender</h3>
+      <p>KES 4,500</p>
+      <button onclick="addToCart('Blender',4500,'images/31.jpeg')">
+          Add to cart
+      </button>
+  </div>
+
+           <div class="card">
+    <img src="images/32.jpeg">
+      <h3>Blender</h3>
+      <p>KES 2,500</p>
+      <button onclick="addToCart('Blender',2500,'images/32.jpeg')">
+          Add to cart
+      </button>
+  </div>
+    <!--Electric Kettle-->
+       <div class="card">
+    <img src="images/33.jpeg">
+      <h3>Electric Jug</h3>
+      <p>KES 1,500</p>
+      <button onclick="addToCart('Electric Jug',1500,'images/33.jpeg')">
+          Add to cart
+      </button>
+  </div>
+
+    <!--pressure cooker-->
+           <div class="card">
+    <img src="images/34.jpeg">
+      <h3>Pressure Cooker</h3>
+      <p>KES 7,500</p>
+      <button onclick="addToCart('Pressure Cooker',7500,'images/34.jpeg')">
+          Add to cart
+      </button>
+  </div>
+</section>
+
+
+<script src="script.js" defer></script>
+</body>
+
+</html>

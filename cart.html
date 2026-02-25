@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JOY HOME APPLIANCES - Cart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<button id="theme-toggle">🌙</button>
+
+<body>
+
+  <h1>Your Cart</h1>
+
+  <!-- Cart items will be displayed here -->
+  <div id="cart-items" class="cart-items"></div>
+
+  <!-- Order summary -->
+  <div class="cart-container">
+    <div class="order-card">
+      <h2>Order Summary</h2>
+
+      <div class="row">
+        <span>Subtotal:</span>
+        <span id="subtotal">KES 0</span>
+      </div>
+
+      <div class="row">
+        <span>Service Fee:</span>
+        <span>KES 30</span>
+      </div>
+
+      <hr>
+
+      <div class="row total">
+        <span>Grand Total:</span>
+        <span id="grand-total">KES 0</span>
+      </div>
+
+      <button class="whatsapp-btn" onclick="orderWhatsApp()">
+        💬 Order via WhatsApp
+      </button>
+
+      <button class="continue-btn" onclick="goBack()">
+        Continue Shopping
+      </button>
+    </div>
+  </div>
+
+  <!-- Link your script -->
+  <script src="script.js" defer></script>
+</body>
+</html>
